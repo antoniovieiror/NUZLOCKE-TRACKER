@@ -6,7 +6,7 @@ const url = process.argv[2];
 const label = process.argv[3] || null;
 
 if (!url) {
-  console.error('Usage: node screenshot.mjs <url> [label]');
+  console.error('Usage: node scripts/screenshot.mjs <url> [label]');
   process.exit(1);
 }
 
